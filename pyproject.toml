@@ -1,0 +1,8 @@
+[project]
+name = "rag-against-the-machine"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2,<3", "fire>=0.7,<1", "tqdm>=4,<5", "transformers>=4.51,<5", "torch>=2.4,<3"]
+
+[dependency-groups]
+dev = ["flake8", "mypy", "pytest", "types-tqdm"]
