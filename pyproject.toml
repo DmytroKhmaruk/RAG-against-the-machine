@@ -6,3 +6,8 @@ dependencies = ["pydantic>=2,<3", "fire>=0.7,<1", "tqdm>=4,<5", "transformers>=4
 
 [dependency-groups]
 dev = ["flake8", "mypy", "pytest", "types-tqdm"]
+
+[tool.uv]
+package = false
+no-cache = true
+link-mode = "copy"
